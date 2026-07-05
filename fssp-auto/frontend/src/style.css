@@ -1,0 +1,65 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg: #11111b;
+  --surface: #1e1e2e;
+  --surface2: #181825;
+  --border: #313244;
+  --text: #cdd6f4;
+  --text2: #a6adc8;
+  --text3: #6c7086;
+  --blue: #89b4fa;
+  --green: #a6e3a1;
+  --red: #f38ba8;
+  --yellow: #f9e2af;
+  --peach: #fab387;
+  --mauve: #cba6f7;
+  --sans: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --mono: 'JetBrains Mono', 'Fira Code', Consolas, monospace;
+
+  font-family: var(--sans);
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--text);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+a {
+  color: var(--blue);
+}
+
+h1, h2, h3 {
+  color: var(--text);
+}
+
+#app {
+  width: 100%;
+}
+
+input, textarea, select {
+  font-family: var(--sans);
+  font-size: 0.9rem;
+}
+
+::selection {
+  background: var(--blue);
+  color: var(--bg);
+}
+
+@media (max-width: 640px) {
+  :root {
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "fssp-deepseek",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-stack FSSP automation app",
+  "scripts": {
+    "dev": "concurrently -n BE,FE -c cyan,green \"npm run dev --prefix fssp-auto/backend\" \"npm run dev --prefix fssp-auto/frontend\"",
+    "dev:be": "npm run dev --prefix fssp-auto/backend",
+    "dev:fe": "npm run dev --prefix fssp-auto/frontend",
+    "build": "npm run build --prefix fssp-auto/frontend",
+    "start": "npm run start --prefix fssp-auto/backend"
+  },
+  "devDependencies": {
+    "concurrently": "^10.0.3"
+  }
+}
